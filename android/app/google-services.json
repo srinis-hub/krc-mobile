@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "431910365907",
+    "project_id": "krc-college",
+    "storage_bucket": "krc-college.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431910365907:android:20e06fbae27172273a8226",
+        "android_client_info": {
+          "package_name": "com.example.krc_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKoR0DpGl4pcxxCMEz1tHFONUBmnqSeco"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
